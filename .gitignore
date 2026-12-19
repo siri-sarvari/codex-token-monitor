@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Keep local credentials, session logs, and debug output out of the repository.
+.env
+.env.*
+!.env.example
+.codex/
+*.jsonl
+*.log
