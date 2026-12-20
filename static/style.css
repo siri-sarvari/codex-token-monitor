@@ -26,3 +26,5 @@
 @media(max-width:600px){.usage-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}}
 
 footer p{margin:8px 0 0}
+
+#detail .prompt-heading{margin-top:30px}

@@ -17,8 +17,9 @@ Open [http://localhost:8765](http://localhost:8765). Stop the application with *
 
 - Input, cached and uncached input, output, reasoning, and total tokens.
 - Usage grouped by conversation or project, with searchable tables.
-- Individual prompts, newest first, with sortable usage columns and expandable details.
-- Recorded model calls, average input per call, usage by agent, and compaction frequency.
+- Individual prompts, newest first, with sortable usage columns (including uncached input) and expandable details. When sorting usage columns, missing values stay last in either direction.
+- Recorded model calls, average input per call, and compaction frequency.
+- A main-agent/sub-agent consumption breakdown above each conversation's prompts; agent rows show separate consumption already included in conversation totals.
 - Last recorded remaining Codex allowance, when available in the logs.
 - Automatic updates, manual refresh, and dark mode.
 
